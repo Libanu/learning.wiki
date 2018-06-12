@@ -6,8 +6,8 @@ para adicionar nova pasta/documento ao programa GIT
 `git add "nome do novo pasta/documento"`
 
 # commit
-e para (gravar, mandar a imformacao do programa do editor de texto do meu computador para o git e gravar) to take a snapshot of the sistem
-the command is like 
+tenho que ter uma pasta um documento e quero como que quardar , um snapshot do que estou a escreverer to take a snapshot of the sistem mas que fica so no computador, guarda as mudancas recentes no documento tipo fotografia
+ 
 
 `git commit -a -m"message or note"`
 
