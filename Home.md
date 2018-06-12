@@ -1,3 +1,3 @@
 [[Shortcuts]]
 
-[[introcoes para Git]]
+[[introcoes para qualquer dos gits Git]]
