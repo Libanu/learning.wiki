@@ -11,8 +11,9 @@ tenho que ter uma pasta um documento e quero como que quardar , um snapshot do q
 
 `git commit -a -m"message or note"`
 
--a means save everything
--m is the message to explain what and why you are doing so (example: the background is now green instead of red)
+ -a means save everything
+
+ -m is the message to explain what and why you are doing so (example: the background is now green instead of red)
 
 # push
  
