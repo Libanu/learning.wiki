@@ -1,7 +1,9 @@
 
 
 # add
-para adicionar ao programa GIT (para por online)
+para adicionar nova pasta/documento ao programa GIT 
+
+`git add "nome do novo pasta/documento"`
 
 # commit
 e para (gravar, mandar a imformacao do programa do editor de texto do meu computador para o git e gravar) to take a snapshot of the sistem
