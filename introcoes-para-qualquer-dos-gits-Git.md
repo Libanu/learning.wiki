@@ -18,3 +18,5 @@ tenho que ter uma pasta um documento e quero como que quardar , um snapshot do q
 # push
  
 is used to send syncronize the computer with the REMOTE (whatever github / another computer )
+
+` git push origin master`
