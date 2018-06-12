@@ -4,7 +4,7 @@
 para adicionar ao programa GIT (para por online)
 
 # commit
-para (gravar) to take a snapshot of the sistem
+e para (gravar, mandar a imformacao do programa do editor de texto do meu computador para o git e gravar) to take a snapshot of the sistem
 the command is like 
 
 `git commit -a -m"message or note"`
