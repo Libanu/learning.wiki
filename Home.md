@@ -1,3 +1,3 @@
-[[Shortcut]]
+[[Shortcuts]]
 
 [[Git Command]]
