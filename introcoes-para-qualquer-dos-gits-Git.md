@@ -14,4 +14,4 @@ the command is like
 
 # push
  
-
+is used to send syncronize the computer with the REMOTE (whatever github / another computer )
