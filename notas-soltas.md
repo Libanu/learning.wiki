@@ -1,0 +1,2 @@
+para programar no phyton escreves no editor de testo (kate) e mandas para o terminal do linux. como? 
+gravar o documento com certo nome depois abrir o documento e abrir o terminal do linux depois escrevo no terminal: python espaco e o nome da file
