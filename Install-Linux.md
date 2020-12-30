@@ -1,0 +1,1 @@
+Download the iso from https://software.opensuse.org/distributions/leap
