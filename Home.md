@@ -1,3 +1,5 @@
+[[Install Linux]]
+
 [[Shortcuts]]
 
 [[introcoes para qualquer dos gits Git]]
