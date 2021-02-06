@@ -1,0 +1,1 @@
+**\n**    passa para proxima linha ou deixa uma linha em vazio,  **endl**  e outra maneira de passar para outra linha ou terminala
